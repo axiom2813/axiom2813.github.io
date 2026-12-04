@@ -1,0 +1,1073 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>七七动漫网_原创动画高清观看平台_二次元创作者社区</title>
+<meta name="description" content="七七动漫网官方网站，专注原创动画与二次元内容的高清视频平台，汇聚专业创作者，构建值得信赖的动漫内容生态，持续运营的动画品牌社区。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ff5d8f'/%3E%3Ccircle cx='24' cy='26' r='5' fill='%23fff'/%3E%3Ccircle cx='42' cy='26' r='5' fill='%23fff'/%3E%3Cpath d='M22 42c6 6 16 6 22 0' stroke='%23fff' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#2a2140;
+  --ink-soft:#5b5273;
+  --line:#ece7f5;
+  --bg:#fdfbff;
+  --card:#ffffff;
+  --brand:#ff5d8f;
+  --brand-deep:#d43a6c;
+  --violet:#7b5cff;
+  --mint:#2fbfa3;
+  --amber:#ffb03a;
+  --lav:#f3eeff;
+  --radius:18px;
+  --shadow:0 12px 34px rgba(74,44,120,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:118px}
+body{
+  margin:0;font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;-webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:800;letter-spacing:.2px}
+p{margin:0}
+a{color:inherit;text-decoration:none}
+img,svg{max-width:100%;display:block}
+ul{margin:0;padding:0;list-style:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;letter-spacing:1.5px;color:var(--brand-deep);text-transform:uppercase}
+.eyebrow::before{content:"";width:22px;height:3px;border-radius:3px;background:linear-gradient(90deg,var(--brand),var(--violet))}
+.sec{padding:64px 0}
+.sec-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:30px}
+.sec-head h2{font-size:clamp(24px,3vw,34px)}
+.sec-head .sub{color:var(--ink-soft);font-size:15px;max-width:620px;margin-top:8px}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--lav);color:var(--violet)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 22px;border-radius:999px;font-weight:700;font-size:14px;transition:.25s;border:1px solid transparent}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--violet));color:#fff;box-shadow:0 10px 24px rgba(255,93,143,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(255,93,143,.42)}
+.btn-ghost{border-color:var(--line);background:#fff;color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-deep)}
+.btn-sm{padding:7px 15px;font-size:13px}
+
+/* 公告条 + 页头 */
+.sticky-shell{position:sticky;top:0;z-index:60}
+.notice{background:linear-gradient(90deg,#2a2140,#4a3374);color:#f3eeff;font-size:13px}
+.notice .wrap{display:flex;align-items:center;gap:12px;padding:9px 0;overflow:hidden}
+.notice .dot{flex:0 0 auto;width:8px;height:8px;border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px rgba(255,93,143,.25)}
+.notice-track{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.notice-track b{color:var(--amber)}
+.notice a{color:#fff;font-weight:700;white-space:nowrap;text-decoration:underline;text-underline-offset:3px}
+.site-head{background:rgba(253,251,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.head-inner{display:flex;align-items:center;gap:24px;padding:14px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:20px;letter-spacing:.5px;flex:0 0 auto}
+.logo-mark{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,var(--brand),var(--violet));display:grid;place-items:center;color:#fff;font-size:17px;box-shadow:0 6px 16px rgba(123,92,255,.35)}
+.logo small{display:block;font-size:10px;font-weight:600;color:var(--ink-soft);letter-spacing:2px}
+.nav{display:flex;gap:4px;flex:1;min-width:0}
+.nav a{padding:8px 13px;border-radius:10px;font-size:14.5px;font-weight:600;color:var(--ink-soft);transition:.2s;white-space:nowrap}
+.nav a:hover{color:var(--brand-deep);background:var(--lav)}
+.search{position:relative;flex:0 0 210px}
+.search input{width:100%;padding:10px 38px 10px 14px;border-radius:999px;border:1px solid var(--line);background:#fff;font-size:13.5px;outline:none;transition:.2s;color:var(--ink)}
+.search input:focus{border-color:var(--violet);box-shadow:0 0 0 4px rgba(123,92,255,.10)}
+.search .ico{position:absolute;right:13px;top:50%;transform:translateY(-50%);font-size:14px;color:var(--ink-soft)}
+.search-result{position:absolute;left:0;right:0;top:calc(100% + 8px);background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);padding:8px;font-size:13px;display:none;z-index:80}
+.search-result.show{display:block}
+.search-result li{padding:7px 10px;border-radius:8px;color:var(--ink-soft)}
+.search-result li:hover{background:var(--lav);color:var(--brand-deep)}
+.burger{display:none;width:42px;height:42px;border-radius:12px;border:1px solid var(--line);background:#fff;place-items:center;font-size:19px;flex:0 0 auto}
+
+/* 首屏 */
+.hero{padding:56px 0 30px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;width:520px;height:520px;right:-180px;top:-160px;border-radius:50%;background:radial-gradient(circle,rgba(255,93,143,.18),transparent 65%);z-index:-1}
+.hero-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,5fr);gap:48px;align-items:center}
+.hero h1{font-size:clamp(32px,4.4vw,54px);letter-spacing:-.5px;margin:14px 0 18px}
+.hero h1 em{font-style:normal;background:linear-gradient(120deg,var(--brand),var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-lead{color:var(--ink-soft);font-size:16px;max-width:520px}
+.hero-lead b{color:var(--ink)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 30px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;max-width:520px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.stat b{display:block;font-size:22px;letter-spacing:-.5px;background:linear-gradient(120deg,var(--brand-deep),var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat span{font-size:12px;color:var(--ink-soft)}
+.hero-visual{position:relative}
+.hero-visual figure{margin:0;border-radius:26px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff}
+.hero-visual figcaption{position:absolute;left:18px;bottom:18px;right:18px;background:rgba(42,33,64,.72);backdrop-filter:blur(6px);color:#fff;border-radius:14px;padding:12px 16px;font-size:13px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.hero-badge{position:absolute;top:-16px;left:-16px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 14px;box-shadow:var(--shadow);font-size:12px;font-weight:800;color:var(--brand-deep)}
+.hero-badge b{display:block;font-size:18px;color:var(--ink)}
+
+/* 通用卡片 */
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.28s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#e2d8f8}
+.grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.grid-4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.meta{display:flex;flex-wrap:wrap;gap:10px;font-size:12.5px;color:var(--ink-soft);align-items:center}
+.cover{position:relative;aspect-ratio:16/9;overflow:hidden;background:var(--lav)}
+.cover img{width:100%;height:100%;object-fit:cover}
+.cover .play{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(180deg,transparent 40%,rgba(42,33,64,.45));opacity:0;transition:.25s}
+.card:hover .cover .play,.focus-main:hover .play{opacity:1}
+.play-btn{width:52px;height:52px;border-radius:50%;background:rgba(255,255,255,.92);display:grid;place-items:center;color:var(--brand-deep);font-size:19px;box-shadow:0 8px 20px rgba(0,0,0,.2)}
+.card-body{padding:18px 20px 20px}
+.card-body h3{font-size:16.5px;margin-bottom:8px}
+.card-body .desc{font-size:13.5px;color:var(--ink-soft);margin-bottom:12px}
+.acts{display:flex;gap:8px;flex-wrap:wrap;border-top:1px dashed var(--line);padding-top:12px;margin-top:12px}
+.acts button,.acts a{font-size:12.5px;font-weight:600;color:var(--ink-soft);padding:5px 10px;border-radius:999px;background:#faf8ff;transition:.2s}
+.acts button:hover{background:var(--lav);color:var(--brand-deep)}
+.acts .on{color:var(--brand-deep);background:#ffe9f0}
+
+/* 焦点区 */
+.focus-wrap{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,4fr);gap:26px;align-items:start}
+.focus-main{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff}
+.focus-main .cover{aspect-ratio:16/9}
+.focus-main .body{padding:20px 24px 24px}
+.focus-main h3{font-size:clamp(19px,2.2vw,24px);margin:10px 0}
+.focus-main p{color:var(--ink-soft);font-size:14px;margin-bottom:14px}
+.side-list{display:flex;flex-direction:column;gap:14px}
+.side-item{display:flex;gap:14px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px;transition:.22s}
+.side-item:hover{border-color:#e2d8f8;box-shadow:var(--shadow);transform:translateX(3px)}
+.side-item .num{flex:0 0 34px;height:34px;border-radius:10px;display:grid;place-items:center;font-weight:900;font-size:14px;color:#fff;background:linear-gradient(135deg,var(--brand),var(--violet))}
+.side-item h4{font-size:14.5px;margin-bottom:4px}
+.side-item p{font-size:12.5px;color:var(--ink-soft)}
+
+/* 视频列表 */
+.vlist{display:flex;flex-direction:column;gap:14px}
+.vrow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px;transition:.22s}
+.vrow:hover{border-color:#e2d8f8;box-shadow:var(--shadow)}
+.vrow:first-child{border-left:4px solid var(--brand)}
+.vrow h4{font-size:15.5px;margin-bottom:6px}
+.vrow .desc{font-size:13px;color:var(--ink-soft);margin-bottom:8px}
+.vrow .tags{display:flex;flex-wrap:wrap;gap:6px}
+.vrow .tag{font-size:11px;padding:2px 9px}
+.vrow .right{display:flex;flex-direction:column;align-items:flex-end;gap:8px;font-size:12px;color:var(--ink-soft)}
+.like-btn{display:inline-flex;align-items:center;gap:5px;border:1px solid var(--line);border-radius:999px;padding:6px 13px;font-size:12.5px;font-weight:700;background:#fff;transition:.2s}
+.like-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.like-btn.on{background:#ffe9f0;border-color:#ffc3d6;color:var(--brand-deep)}
+
+/* 专题 */
+.topics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.topic{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:12px;transition:.25s}
+.topic:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.topic .status{font-size:11.5px;font-weight:700;color:var(--mint);display:flex;align-items:center;gap:6px}
+.status i{width:7px;height:7px;border-radius:50%;background:var(--mint);display:inline-block}
+.topic h3{font-size:17px}
+.topic .desc{font-size:13px;color:var(--ink-soft)}
+.topic ul{display:flex;flex-direction:column;gap:7px;border-top:1px dashed var(--line);padding-top:12px;margin-top:auto}
+.topic li{font-size:12.5px;color:var(--ink-soft);display:flex;gap:8px}
+.topic li::before{content:"▸";color:var(--brand);flex:0 0 auto}
+
+/* 作者 */
+.authors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.author{display:flex;gap:16px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;transition:.25s}
+.author:hover{box-shadow:var(--shadow);border-color:#e2d8f8}
+.avatar{flex:0 0 58px;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;font-weight:900;color:#fff;font-size:20px;letter-spacing:0}
+.author:nth-child(1) .avatar{background:linear-gradient(135deg,#ff5d8f,#ffb03a)}
+.author:nth-child(2) .avatar{background:linear-gradient(135deg,#7b5cff,#2fbfa3)}
+.author:nth-child(3) .avatar{background:linear-gradient(135deg,#2fbfa3,#38a8ff)}
+.author:nth-child(4) .avatar{background:linear-gradient(135deg,#ff8f4d,#ff5d8f)}
+.author-body{min-width:0}
+.author-body h3{font-size:16px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.author-body h3 .tag{font-size:10.5px}
+.author .nums{display:flex;gap:14px;font-size:12px;color:var(--ink-soft);margin:6px 0 8px}
+.author .nums b{color:var(--ink)}
+.author p{font-size:13px;color:var(--ink-soft)}
+.author .more{margin-top:10px;font-size:12.5px;font-weight:700;color:var(--brand-deep);background:none;padding:0}
+.author .more:hover{text-decoration:underline}
+
+/* 评论 */
+.reviews{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.review{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;transition:.2s}
+.review:hover{box-shadow:var(--shadow)}
+.review .who{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.review .who .mini{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:800;color:#fff;flex:0 0 auto}
+.review .who b{font-size:13.5px}
+.review .who span{font-size:11.5px;color:var(--ink-soft)}
+.review p{font-size:13.5px;color:var(--ink-soft)}
+.review .rate{color:var(--amber);font-size:12.5px;letter-spacing:1px;margin-top:8px}
+
+/* 数据榜 */
+.rank-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+.rank-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px}
+.rank-card h3{font-size:16px;margin-bottom:14px;display:flex;justify-content:space-between;align-items:center}
+.rank-card h3 span{font-size:11.5px;font-weight:600;color:var(--ink-soft)}
+.rank-card li{display:flex;align-items:center;gap:12px;padding:9px 0;border-bottom:1px dashed var(--line);font-size:13.5px}
+.rank-card li:last-child{border-bottom:0}
+.rank-card .n{width:22px;height:22px;border-radius:7px;display:grid;place-items:center;font-size:11.5px;font-weight:900;background:var(--lav);color:var(--violet);flex:0 0 auto}
+.rank-card li:nth-child(1) .n{background:linear-gradient(135deg,var(--brand),var(--violet));color:#fff}
+.rank-card .val{margin-left:auto;font-size:12px;color:var(--ink-soft)}
+
+/* 图文索引 + 灵感 */
+.index-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.index-card{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:.25s}
+.index-card:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.index-card .cover{aspect-ratio:16/10}
+.index-card .body{padding:16px 18px 18px}
+.index-card .body h3{font-size:15px;margin-bottom:6px}
+.index-card .body p{font-size:12.5px;color:var(--ink-soft)}
+.ideas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:26px}
+.idea{background:linear-gradient(160deg,#fff,#faf7ff);border:1px solid var(--line);border-radius:16px;padding:18px}
+.idea h4{font-size:14.5px;margin-bottom:6px}
+.idea p{font-size:12.5px;color:var(--ink-soft)}
+
+/* 企业动态 */
+.news{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.news-item{border-left:3px solid var(--violet);background:#fff;border-radius:0 14px 14px 0;padding:16px 18px}
+.news-item time{font-size:11.5px;color:var(--brand-deep);font-weight:700}
+.news-item h3{font-size:14.5px;margin:6px 0}
+.news-item p{font-size:12.5px;color:var(--ink-soft)}
+
+/* 合作 */
+.partners{display:flex;flex-wrap:wrap;gap:14px}
+.partner{flex:1 1 150px;min-width:130px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;text-align:center;font-weight:800;font-size:14px;color:var(--ink-soft);transition:.22s}
+.partner:hover{color:var(--brand-deep);border-color:#e2d8f8;transform:translateY(-3px)}
+
+/* FAQ */
+.faq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:0 18px;transition:.2s}
+details[open]{border-color:#e2d8f8;box-shadow:var(--shadow)}
+summary{cursor:pointer;list-style:none;padding:16px 0;font-weight:700;font-size:14.5px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--brand);font-size:18px;font-weight:700;transition:.2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{font-size:13.5px;color:var(--ink-soft);padding-bottom:16px;margin:0}
+
+/* 深度解析 */
+.analysis{background:linear-gradient(160deg,#fff,#f7f3ff);border:1px solid var(--line);border-radius:24px;padding:clamp(24px,4vw,46px)}
+.analysis-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px}
+.analysis h2{font-size:clamp(22px,2.8vw,30px);margin:10px 0 16px}
+.analysis .intro{color:var(--ink-soft);font-size:14.5px}
+.analysis article h3{font-size:16.5px;margin:22px 0 8px;padding-left:12px;border-left:4px solid var(--brand)}
+.analysis article p{font-size:14px;color:var(--ink-soft);margin-bottom:6px}
+.analysis aside{position:relative}
+.quote{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:var(--shadow)}
+.quote h4{font-size:15px;margin-bottom:8px}
+.quote p{font-size:13px;color:var(--ink-soft)}
+.quote ul{margin-top:12px;display:flex;flex-direction:column;gap:8px}
+.quote li{font-size:12.5px;color:var(--ink-soft);display:flex;gap:8px}
+.quote li b{color:var(--violet)}
+
+/* 页脚 */
+.footer{background:#221a36;color:#cfc7e0;margin-top:64px;padding:52px 0 24px}
+.foot-grid{display:grid;grid-template-columns:minmax(0,2fr) repeat(3,minmax(0,1fr));gap:32px}
+.footer .logo{color:#fff;font-size:19px}
+.footer .logo small{color:#a99fc4}
+.footer p{font-size:13px;color:#a99fc4;margin-top:12px;max-width:320px}
+.footer h4{color:#fff;font-size:14px;margin-bottom:12px}
+.footer li{font-size:13px;margin-bottom:8px;color:#a99fc4}
+.footer li a:hover{color:var(--brand)}
+.footer .bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:34px;padding-top:18px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:12px;color:#8e85a8}
+.footer .badges{display:flex;gap:8px;flex-wrap:wrap}
+.footer .badges span{border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:3px 10px;font-size:11px}
+
+/* 弹窗 & toast */
+.modal-mask{position:fixed;inset:0;background:rgba(30,22,50,.55);backdrop-filter:blur(3px);display:none;place-items:center;z-index:120;padding:20px}
+.modal-mask.show{display:grid}
+.modal{background:#fff;border-radius:20px;padding:26px;width:min(440px,100%);box-shadow:0 30px 70px rgba(0,0,0,.3);animation:pop .25s ease}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{font-size:18px;margin-bottom:8px}
+.modal p{font-size:13.5px;color:var(--ink-soft);margin-bottom:16px}
+.modal textarea,.modal input{width:100%;border:1px solid var(--line);border-radius:12px;padding:11px 13px;font-size:13.5px;font-family:inherit;outline:none;margin-bottom:12px;resize:vertical}
+.modal textarea:focus,.modal input:focus{border-color:var(--violet);box-shadow:0 0 0 4px rgba(123,92,255,.1)}
+.modal-acts{display:flex;gap:10px;justify-content:flex-end}
+.toast{position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);background:var(--ink);color:#fff;font-size:13.5px;font-weight:600;padding:11px 22px;border-radius:999px;opacity:0;pointer-events:none;transition:.3s;z-index:150;box-shadow:0 12px 30px rgba(0,0,0,.3)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--violet));color:#fff;font-size:18px;display:grid;place-items:center;box-shadow:0 10px 26px rgba(123,92,255,.4);opacity:0;pointer-events:none;transition:.3s;z-index:100}
+.to-top.show{opacity:1;pointer-events:auto}
+
+@media (max-width:980px){
+  .nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;flex-direction:column;padding:12px;border-bottom:1px solid var(--line);box-shadow:var(--shadow)}
+  .nav.open{display:flex}
+  .site-head{position:relative}
+  .head-inner{flex-wrap:wrap;gap:12px}
+  .burger{display:grid}
+  .search{order:3;flex:1 1 100%}
+  .hero-grid,.focus-wrap,.analysis-grid,.grid-2,.grid-3,.grid-4,.authors,.reviews,.rank-grid,.topics,.index-cards,.ideas,.news,.faq{grid-template-columns:minmax(0,1fr)}
+  .foot-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .hero{padding-top:38px}
+}
+@media (max-width:560px){
+  .stats{grid-template-columns:minmax(0,1fr)}
+  .sec{padding:46px 0}
+  .vrow{grid-template-columns:minmax(0,1fr)}
+  .vrow .right{flex-direction:row;align-items:center;justify-content:space-between;width:100%}
+  .foot-grid{grid-template-columns:minmax(0,1fr)}
+  .notice .wrap{font-size:12px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-shell">
+  <div class="notice">
+    <div class="wrap">
+      <span class="dot" aria-hidden="true"></span>
+      <div class="notice-track"><b>官方发布</b>：《雾港旅人》第 2 季定档 12 月 18 日，七七动漫网独家首播；「冬番共创计划」投稿通道已开启，报名截止 12 月 10 日。</div>
+      <a href="#publish">查看投稿攻略</a>
+    </div>
+  </div>
+  <header class="site-head">
+    <div class="wrap head-inner">
+      <a class="logo" href="#top">
+        <span class="logo-mark" aria-hidden="true">七</span>
+        <span>七七动漫网<small>QIQI ANIME</small></span>
+      </a>
+      <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false">☰</button>
+      <nav class="nav" id="nav" aria-label="主导航">
+        <a href="#focus">焦点推荐</a>
+        <a href="#videos">动画片库</a>
+        <a href="#topics">专题企划</a>
+        <a href="#authors">创作者</a>
+        <a href="#reviews">社区口碑</a>
+        <a href="#rank">榜单</a>
+        <a href="#about">品牌解析</a>
+        <a href="#faq">帮助中心</a>
+      </nav>
+      <div class="search">
+        <input id="searchInput" type="search" placeholder="搜索动画 / 创作者 / 专题" aria-label="站内搜索">
+        <span class="ico" aria-hidden="true">⌕</span>
+        <ul class="search-result" id="searchResult" role="listbox" aria-label="搜索建议"></ul>
+      </div>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- S2 首屏 -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">七七动漫网 · 官方网站</span>
+        <h1>七七动漫网，让每一部<em>原创动画</em>被看见</h1>
+        <p class="hero-lead">作为深耕二次元垂直领域的视频品牌平台，七七动漫网以<b>正版高清</b>内容与<b>专业创作者社区</b>为核心，持续运营一个真实、温暖、有力量的动漫内容生态。企业坚持用户至上，用匠心陪伴每一段成长。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#videos">进入片库 ▶</a>
+          <a class="btn btn-ghost" href="#topics">观看冬番专题</a>
+          <button class="btn btn-ghost" id="heroCopy" type="button">复制官网链接</button>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>4,860+</b><span>正版动画总集数</span></div>
+          <div class="stat"><b>1,270 位</b><span>签约创作者</span></div>
+          <div class="stat"><b>98.2%</b><span>社区好评推荐度</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-badge">本周热播<b>《雾港旅人》</b></div>
+        <figure>
+          <svg viewBox="0 0 800 500" role="img" aria-label="《雾港旅人》首屏主视觉：雾中港口与少女背影插画" style="width:100%;aspect-ratio:16/10">
+            <defs>
+              <linearGradient id="hg1" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#3a2a5e"/><stop offset=".55" stop-color="#7b5cff"/><stop offset="1" stop-color="#ff8fb1"/>
+              </linearGradient>
+              <linearGradient id="hg2" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#ffd7a1"/><stop offset="1" stop-color="#ff5d8f"/>
+              </linearGradient>
+            </defs>
+            <rect width="800" height="500" fill="url(#hg1)"/>
+            <circle cx="640" cy="120" r="58" fill="url(#hg2)" opacity=".9"/>
+            <g fill="#1e1730" opacity=".55">
+              <rect x="40" y="300" width="70" height="200"/><rect x="120" y="250" width="50" height="250"/>
+              <rect x="180" y="330" width="90" height="170"/><rect x="620" y="280" width="60" height="220"/>
+              <rect x="690" y="230" width="80" height="270"/>
+            </g>
+            <g fill="#fff" opacity=".22">
+              <rect x="150" y="280" width="8" height="8"/><rect x="172" y="300" width="8" height="8"/>
+              <rect x="640" y="310" width="8" height="8"/><rect x="700" y="260" width="8" height="8"/>
+            </g>
+            <path d="M0 400 Q200 360 400 400 T800 400 V500 H0Z" fill="#2a2140" opacity=".8"/>
+            <path d="M0 430 Q220 395 420 430 T800 425 V500 H0Z" fill="#191227"/>
+            <g>
+              <path d="M360 300 q20-40 40 0 v100 h-40z" fill="#2b1f45"/>
+              <circle cx="380" cy="286" r="18" fill="#ffd9c4"/>
+              <path d="M362 280 q18-22 36 0 q-4-26-18-26 q-14 0-18 26z" fill="#3d2a63"/>
+              <path d="M400 320 q30 16 56 6" stroke="#ffd9c4" stroke-width="9" fill="none" stroke-linecap="round"/>
+            </g>
+            <g stroke="#ffb03a" stroke-width="2" fill="none" opacity=".9">
+              <circle cx="380" cy="380" r="60"/><circle cx="380" cy="380" r="92" opacity=".4"/>
+            </g>
+            <text x="48" y="80" fill="#ffffff" font-size="26" font-weight="700" opacity=".9">雾港旅人 · 第2季</text>
+            <text x="48" y="112" fill="#ffffff" font-size="15" opacity=".7">原创动画 / 独家首播 / 每周五更新</text>
+          </svg>
+          <figcaption>
+            <span>七七动漫网独家原创 · 正版高清</span>
+            <span class="tag" style="background:#ffb03a;color:#3a2a04">12月18日首播</span>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- S3 焦点 -->
+  <section class="sec" id="focus">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">今日焦点</span>
+          <h2>七七动漫网焦点推荐：编辑精选的原创精品内容</h2>
+          <p class="sub">由七七动漫网内容编辑团队与社区资深创作者共同甄选，每一部都经过画质、剧情与口碑三重把关。</p>
+        </div>
+        <a class="btn btn-ghost btn-sm" href="#videos">查看全部片库 →</a>
+      </div>
+      <div class="focus-wrap">
+        <article class="focus-main card">
+          <div class="cover">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Cdefs%3E%3ClinearGradient id='a' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%232fbfa3'/%3E%3Cstop offset='1' stop-color='%2338a8ff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='640' height='360' fill='%23eafaf7'/%3E%3Ccircle cx='500' cy='90' r='120' fill='url(%23a)' opacity='.35'/%3E%3Cpath d='M0 300 L160 180 L300 260 L430 150 L640 290 V360 H0Z' fill='%232fbfa3' opacity='.5'/%3E%3Cpath d='M0 330 L200 240 L360 320 L520 210 L640 300 V360 H0Z' fill='%231e8f7e' opacity='.65'/%3E%3Cg fill='%23ffffff'%3E%3Ccircle cx='420' cy='210' r='16'/%3E%3Cpath d='M412 240 q8-24 16 0 v40 h-16z'/%3E%3C/g%3E%3Ctext x='36' y='64' font-size='24' font-weight='700' fill='%231e8f7e'%3E星轨下的约定%3C/text%3E%3Ctext x='36' y='94' font-size='14' fill='%232f6e66'%3E治愈系原创 / 全12集 / 4K高清%3C/text%3E%3C/svg%3E" alt="原创治愈动画《星轨下的约定》封面：青绿色山谷与人物剪影" width="640" height="360">
+            <div class="play"><span class="play-btn" aria-hidden="true">▶</span></div>
+          </div>
+          <div class="body">
+            <span class="tag">编辑首选 · 治愈原创</span>
+            <h3>《星轨下的约定》：一部关于陪伴与重建的原创动画</h3>
+            <p>七七动漫网出品的第一部原创季番，讲述海边小镇少年在废弃天文台重拾观测梦想的故事。全片 12 集，采用 4K 高清规格制作，配乐由社区创作者联合完成，上线首周即收获 32 万次收藏，成为平台口碑代表作。</p>
+            <div class="meta">
+              <span>作者：南屿工作室</span><span>·</span><span>播放 268.4 万</span><span>·</span><span>收藏 32.1 万</span>
+            </div>
+            <div class="acts">
+              <button type="button" class="like-btn" data-like>♡ 点赞 <b>0</b></button>
+              <button type="button" data-modal="comment">参与讨论</button>
+              <button type="button" data-copy>复制链接</button>
+            </div>
+          </div>
+        </article>
+        <div class="side-list">
+          <article class="side-item">
+            <span class="num">01</span>
+            <div><h4>《纸上江湖》第 6 集：水墨打斗的镜头拆解</h4><p>创作幕后 · 播放 96.2 万 · 收藏 8.4 万</p></div>
+          </article>
+          <article class="side-item">
+            <span class="num">02</span>
+            <div><h4>城市探索者：在重庆寻找动画取景地</h4><p>城市探索 · 播放 71.5 万 · 收藏 5.9 万</p></div>
+          </article>
+          <article class="side-item">
+            <span class="num">03</span>
+            <div><h4>新人必看：动画分镜脚本入门 12 讲</h4><p>教程干货 · 播放 63.8 万 · 收藏 9.2 万</p></div>
+          </article>
+          <article class="side-item">
+            <span class="num">04</span>
+            <div><h4>访谈：声优林澈聊角色情绪的三层递进</h4><p>人物访谈 · 播放 45.1 万 · 收藏 3.7 万</p></div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S3 视频列表 -->
+  <section class="sec" id="videos" style="background:linear-gradient(180deg,#faf7ff,#fdfbff)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">动画片库</span>
+          <h2>七七动漫网热门视频：原创动画与创作干货持续更新</h2>
+          <p class="sub">片库按热度与更新状态排序，支持标签筛选与收藏。所有内容均为平台正版授权或创作者原创发布。</p>
+        </div>
+        <div class="meta" role="group" aria-label="标签筛选">
+          <button class="tag" data-filter="全部" type="button">全部</button>
+          <button class="tag" data-filter="原创" type="button">原创</button>
+          <button class="tag" data-filter="教程" type="button">教程</button>
+          <button class="tag" data-filter="访谈" type="button">访谈</button>
+        </div>
+      </div>
+      <div class="vlist" id="vlist">
+        <article class="vrow" data-cat="原创">
+          <div>
+            <h4>雾港旅人 第 1 集：雾散之前</h4>
+            <p class="desc">雾港少女在旧灯塔捡到一封未寄出的信，第二季故事由此展开。开篇长镜头与光影处理被社区称为本季最佳。</p>
+            <div class="tags"><span class="tag">原创</span><span class="tag">悬疑</span><span class="tag">高清</span></div>
+            <div class="meta" style="margin-top:8px"><span>作者：南屿工作室</span><span>·</span><span>播放 186.3 万</span><span>·</span><span>收藏 21.6 万</span></div>
+          </div>
+          <div class="right">
+            <button class="like-btn" data-like type="button">♡ 点赞 <b>0</b></button>
+            <button class="like-btn" data-fav type="button">♡ 收藏</button>
+          </div>
+        </article>
+        <article class="vrow" data-cat="教程">
+          <div>
+            <h4>从零开始做一部 3 分钟短片：分镜脚本全流程</h4>
+            <p class="desc">七七动漫网创作学院出品，拆解 11 个镜头调度要点，附可下载的分镜模板，新人友好。</p>
+            <div class="tags"><span class="tag">教程</span><span class="tag">分镜</span><span class="tag">干货</span></div>
+            <div class="meta" style="margin-top:8px"><span>作者：镜间茶话</span><span>·</span><span>播放 92.7 万</span><span>·</span><span>收藏 14.8 万</span></div>
+          </div>
+          <div class="right">
+            <button class="like-btn" data-like type="button">♡ 点赞 <b>0</b></button>
+            <button class="like-btn" data-fav type="button">♡ 收藏</button>
+          </div>
+        </article>
+        <article class="vrow" data-cat="原创">
+          <div>
+            <h4>纸上江湖 第 6 集：一笔水墨的千军万马</h4>
+            <p class="desc">以传统水墨笔触完成的打斗段落，单帧手绘最高达 43 层，创作幕后同步上线。</p>
+            <div class="tags"><span class="tag">原创</span><span class="tag">国风</span><span class="tag">创作幕后</span></div>
+            <div class="meta" style="margin-top:8px"><span>作者：墨行社</span><span>·</span><span>播放 118.6 万</span><span>·</span><span>收藏 12.3 万</span></div>
+          </div>
+          <div class="right">
+            <button class="like-btn" data-like type="button">♡ 点赞 <b>0</b></button>
+            <button class="like-btn" data-fav type="button">♡ 收藏</button>
+          </div>
+        </article>
+        <article class="vrow" data-cat="访谈">
+          <div>
+            <h4>声优访谈：林澈谈「情绪三层递进」配音法</h4>
+            <p class="desc">从气息、语气到停顿，一次关于角色塑造的深度对谈，附现场示范片段。</p>
+            <div class="tags"><span class="tag">访谈</span><span class="tag">配音</span><span class="tag">人物</span></div>
+            <div class="meta" style="margin-top:8px"><span>作者：七七编辑部</span><span>·</span><span>播放 51.2 万</span><span>·</span><span>收藏 4.9 万</span></div>
+          </div>
+          <div class="right">
+            <button class="like-btn" data-like type="button">♡ 点赞 <b>0</b></button>
+            <button class="like-btn" data-fav type="button">♡ 收藏</button>
+          </div>
+        </article>
+        <article class="vrow" data-cat="教程">
+          <div>
+            <h4>剪辑思路：让 8 秒转场讲完一个情绪转折</h4>
+            <p class="desc">以三段热门原创片段为例，讲清楚节奏、留白与音效的配合逻辑。</p>
+            <div class="tags"><span class="tag">教程</span><span class="tag">剪辑</span><span class="tag">干货</span></div>
+            <div class="meta" style="margin-top:8px"><span>作者：帧里工作室</span><span>·</span><span>播放 38.4 万</span><span>·</span><span>收藏 6.1 万</span></div>
+          </div>
+          <div class="right">
+            <button class="like-btn" data-like type="button">♡ 点赞 <b>0</b></button>
+            <button class="like-btn" data-fav type="button">♡ 收藏</button>
+          </div>
+        </article>
+        <article class="vrow" data-cat="原创">
+          <div>
+            <h4>星轨下的约定 第 12 集（完结）：等一颗星回来</h4>
+            <p class="desc">季终集上线，天文台重新亮灯的那个夜晚，社区大量观众留言「被治愈到了」。</p>
+            <div class="tags"><span class="tag">原创</span><span class="tag">治愈</span><span class="tag">完结</span></div>
+            <div class="meta" style="margin-top:8px"><span>作者：南屿工作室</span><span>·</span><span>播放 142.9 万</span><span>·</span><span>收藏 19.5 万</span></div>
+          </div>
+          <div class="right">
+            <button class="like-btn" data-like type="button">♡ 点赞 <b>0</b></button>
+            <button class="like-btn" data-fav type="button">♡ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 专题 -->
+  <section class="sec" id="topics">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">专题企划</span>
+          <h2>七七动漫网冬番专题：多元题材的精品内容企划</h2>
+          <p class="sub">平台每季度发起共创企划，围绕内容生态与社区成长，让创作者和观众一起参与。</p>
+        </div>
+      </div>
+      <div class="topics">
+        <article class="topic">
+          <span class="status"><i></i>更新中 · 已上线 6 集</span>
+          <h3>雾港旅人 第二季</h3>
+          <p class="desc">悬疑与治愈交错的原创季番，用一座雾中港口串起三代人的记忆。</p>
+          <ul>
+            <li>第 1 集 雾散之前</li>
+            <li>第 2 集 灯塔的旧信</li>
+            <li>第 6 集 潮汐时刻表</li>
+          </ul>
+        </article>
+        <article class="topic">
+          <span class="status"><i></i>征集中 · 12 月 10 日截止</span>
+          <h3>冬番共创计划 · 报名中</h3>
+          <p class="desc">面向全站创作者征集 3 分钟以内的原创短片，入选作品将在官网首页推荐位展示。</p>
+          <ul>
+            <li>投稿攻略：3 分钟叙事结构</li>
+            <li>创作灵感：冬季色彩与画面温度</li>
+            <li>作品上传与审核说明</li>
+          </ul>
+        </article>
+        <article class="topic">
+          <span class="status"><i></i>已完结 · 共 8 期</span>
+          <h3>幕后拆解：原创动画的 8 堂幕后课</h3>
+          <p class="desc">从角色设定到最终混音，由七七动漫网签约创作者联合录制，适合进阶学习。</p>
+          <ul>
+            <li>角色设定稿的三个阶段</li>
+            <li>光影与情绪的关系</li>
+            <li>混音如何托住画面</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S5 作者 -->
+  <section class="sec" id="authors" style="background:#faf7ff">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">创作者矩阵</span>
+          <h2>七七动漫网签约创作者：专业而真实的原创力量</h2>
+          <p class="sub">平台持续运营创作者生态，提供分成、流量与创作支持，让好内容被更多人看到。</p>
+        </div>
+      </div>
+      <div class="authors">
+        <article class="author">
+          <div class="avatar" aria-hidden="true">南</div>
+          <div class="author-body">
+            <h3>南屿工作室 <span class="tag">原创动画</span></h3>
+            <div class="nums"><span>作品 <b>26</b></span><span>粉丝 <b>38.6 万</b></span></div>
+            <p>专注治愈系原创季番创作，代表作《星轨下的约定》《雾港旅人》。团队坚持手绘分镜与实景采风，希望做出让观众愿意反复观看的作品。</p>
+            <button class="more" type="button" data-author="南屿工作室">查看作者主页 →</button>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar" aria-hidden="true">镜</div>
+          <div class="author-body">
+            <h3>镜间茶话 <span class="tag">教程干货</span></h3>
+            <div class="nums"><span>作品 <b>74</b></span><span>粉丝 <b>22.4 万</b></span></div>
+            <p>动画分镜与脚本教学创作者，七七动漫网创作学院常驻讲师。擅长把复杂的镜头语言拆成新人能照做的步骤，课程累计收藏超 40 万。</p>
+            <button class="more" type="button" data-author="镜间茶话">查看作者主页 →</button>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar" aria-hidden="true">墨</div>
+          <div class="author-body">
+            <h3>墨行社 <span class="tag">国风原创</span></h3>
+            <div class="nums"><span>作品 <b>18</b></span><span>粉丝 <b>31.2 万</b></span></div>
+            <p>以水墨与剪纸美学为核心的小型创作团体，代表作《纸上江湖》。坚持逐帧手绘，也积极与非遗手艺人合作，让传统技法进入动画表达。</p>
+            <button class="more" type="button" data-author="墨行社">查看作者主页 →</button>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar" aria-hidden="true">帧</div>
+          <div class="author-body">
+            <h3>帧里工作室 <span class="tag">剪辑思路</span></h3>
+            <div class="nums"><span>作品 <b>52</b></span><span>粉丝 <b>16.8 万</b></span></div>
+            <p>专注剪辑节奏与声音设计的创作团队，为平台多部原创短片提供后期支持。内容偏实用，强调「先想清楚情绪再动手剪」。</p>
+            <button class="more" type="button" data-author="帧里工作室">查看作者主页 →</button>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar" aria-hidden="true">林</div>
+          <div class="author-body">
+            <h3>林澈 <span class="tag">配音访谈</span></h3>
+            <div class="nums"><span>作品 <b>33</b></span><span>粉丝 <b>27.5 万</b></span></div>
+            <p>动画配音演员与声音导演，参与《雾港旅人》主要角色配音。常在平台分享气息控制与角色情绪拆解的实战经验，广受新人欢迎。</p>
+            <button class="more" type="button" data-author="林澈">查看作者主页 →</button>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar" aria-hidden="true">屿</div>
+          <div class="author-body">
+            <h3>屿城行者 <span class="tag">城市探索</span></h3>
+            <div class="nums"><span>作品 <b>41</b></span><span>粉丝 <b>19.3 万</b></span></div>
+            <p>在真实城市里寻找动画取景地的影像创作者，走过 23 座城市。作品兼顾在地文化与城市观察，被社区称为「动画巡礼地图」。</p>
+            <button class="more" type="button" data-author="屿城行者">查看作者主页 →</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 评论 -->
+  <section class="sec" id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">社区口碑</span>
+          <h2>七七动漫网用户评价：来自真实观众与创作者的声音</h2>
+          <p class="sub">口碑来自持续运营的社区沉淀，以下为近期精选短评摘录。</p>
+        </div>
+      </div>
+      <div class="reviews">
+        <article class="review">
+          <div class="who"><span class="mini" style="background:#7b5cff">柚</span><div><b>柚子汽水</b><br><span>观看 214 部</span></div></div>
+          <p>《雾港旅人》第一集那个长镜头我真的一直倒回去看，海雾的层次感特别细。希望官方多开一点幕后内容。</p>
+          <div class="rate">★★★★★</div>
+        </article>
+        <article class="review">
+          <div class="who"><span class="mini" style="background:#2fbfa3">阿</span><div><b>阿岚的胶片机</b><br><span>社区活跃 3 年</span></div></div>
+          <p>作为独立创作者，能感受到平台对新人挺友好的。去年参加共创计划，虽然没入选，但收到了很具体的修改建议。</p>
+          <div class="rate">★★★★☆</div>
+        </article>
+        <article class="review">
+          <div class="who"><span class="mini" style="background:#ff8f4d">小</span><div><b>小满不吃糖</b><br><span>亲子观影</span></div></div>
+          <p>陪孩子一起看了《星轨下的约定》，画面干净，节奏舒服，看完他还跑去问天文台是什么。这类内容真的值得推荐。</p>
+          <div class="rate">★★★★★</div>
+        </article>
+        <article class="review">
+          <div class="who"><span class="mini" style="background:#ff5d8f">半</span><div><b>半山茶室</b><br><span>国风爱好者</span></div></div>
+          <p>水墨打斗那段的帧数真的下功夫了。有个小建议：希望片尾能更完整地列出参与制作的手艺人名单。</p>
+          <div class="rate">★★★★☆</div>
+        </article>
+        <article class="review">
+          <div class="who"><span class="mini" style="background:#38a8ff">周</span><div><b>周三下午三点</b><br><span>剪辑学习者</span></div></div>
+          <p>分镜教程讲得比较实在，不是那种只喊口号的。跟着做了一遍，作业居然被作者回复了，体验感很好。</p>
+          <div class="rate">★★★★★</div>
+        </article>
+        <article class="review">
+          <div class="who"><span class="mini" style="background:#b06cff">夜</span><div><b>夜航船</b><br><span>番剧长评作者</span></div></div>
+          <p>整体内容品质在往上走，不过部分老番的画质修复还有提升空间，希望官方后续能安排。</p>
+          <div class="rate">★★★☆☆</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据榜单 -->
+  <section class="sec" id="rank" style="background:#faf7ff">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">数据榜单</span>
+          <h2>七七动漫网排行榜：热度、口碑与新人榜同步更新</h2>
+          <p class="sub">数据按最近 7 天播放、互动与收藏综合计算，榜单每次更新均在官网公示。</p>
+        </div>
+      </div>
+      <div class="rank-grid">
+        <div class="rank-card">
+          <h3>热度榜 <span>更新于 12/01</span></h3>
+          <ul>
+            <li><span class="n">1</span>雾港旅人 第1集<span class="val">186.3 万</span></li>
+            <li><span class="n">2</span>星轨下的约定 第12集<span class="val">142.9 万</span></li>
+            <li><span class="n">3</span>纸上江湖 第6集<span class="val">118.6 万</span></li>
+            <li><span class="n">4</span>分镜脚本全流程<span class="val">92.7 万</span></li>
+            <li><span class="n">5</span>重庆取景地巡礼<span class="val">71.5 万</span></li>
+          </ul>
+        </div>
+        <div class="rank-card">
+          <h3>口碑榜 <span>综合评分</span></h3>
+          <ul>
+            <li><span class="n">1</span>星轨下的约定<span class="val">9.5 分</span></li>
+            <li><span class="n">2</span>雾港旅人 第二季<span class="val">9.3 分</span></li>
+            <li><span class="n">3</span>纸上江湖<span class="val">9.1 分</span></li>
+            <li><span class="n">4</span>幕后拆解 8 堂课<span class="val">8.9 分</span></li>
+            <li><span class="n">5</span>声优访谈系列<span class="val">8.8 分</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌深度解析 -->
+  <section class="sec" id="about">
+    <div class="wrap">
+      <div class="analysis">
+        <div class="analysis-grid">
+          <div>
+            <span class="eyebrow">品牌解析</span>
+            <h2>七七动漫网关键词解析：一个动漫视频品牌的十年答案</h2>
+            <p class="intro">七七动漫网这六个字，承载的不只是一个网站名字，更是一套关于原创、正版与社区陪伴的长期实践。作为企业级视频品牌，我们把「看动画」这件事做成了可持续的内容生态。</p>
+            <div class="quote" style="margin-top:24px">
+              <h4>品牌一句话</h4>
+              <p>七七动漫网官方网站，以原创动画为根，以创作者社区为翼，做值得信赖的二次元内容平台。</p>
+              <ul>
+                <li><b>·</b>正版高清片库，持续扩充</li>
+                <li><b>·</b>签约创作者 1,270 位</li>
+                <li><b>·</b>年度共创企划 4 期</li>
+              </ul>
+            </div>
+          </div>
+          <article>
+            <h3>拆解一：七七，是陪伴感的数字</h3>
+            <p>「七七」在中文语境里天然带着日常与亲切，像是每个周五晚上准时更新的一集动画。七七动漫网从创立之初就选择这个有温度的名字，希望平台不是冷冰冰的播放器，而是观众每周都想回来看看的地方。企业把更新节奏固定为周五晚间，让「等更新」成为社区共同的生活节拍，而不是被动等待。这种贴近日常的运营方式，正是品牌能与用户长期陪伴的基础。</p>
+            <h3>拆解二：动漫，是垂直领域的专业承诺</h3>
+            <p>「动漫」两个字意味着平台只做这一件事，并且要做得专业。七七动漫网在剪辑规范、字幕标准、音轨处理上都建立了内部流程，所有上线内容需经过画质与版权双重校验。平台与多家动画制作团队建立长期合作，坚持正版授权，尊重每一位创作者的心血。对观众而言，这意味着打开页面就能看到高清、稳定、完整的作品；对创作者而言，这意味着作品不会被随意搬运。深耕垂直领域，是七七动漫网被用户首选的底层原因。</p>
+            <h3>拆解三：网，是内容生态的连接方式</h3>
+            <p>「网」不是简单的网站后缀，而是内容生态的结构隐喻。七七动漫网把创作者、观众、制作团队与品牌伙伴连接在同一张网络里：观众在评论区留下反馈，创作者从反馈里找到下一部作品的灵感，平台则把优质内容推上首页焦点。我们设有创作学院、共创企划、新人扶持与作品投票等机制，让每个角色都能在社区里找到位置。企业相信，真正的影响力不来自单点爆款，而来自持续运营的社区活力，来自多元与包容的创作氛围。</p>
+            <h3>拆解四：从关键词到品牌资产</h3>
+            <p>当用户在搜索框里输入七七动漫网，他们寻找的往往不只是一个视频入口，而是一种确定的品质预期。为了守住这份预期，平台坚持三项原则：原创优先、正版高清、社区共建。每一部重点作品都配有创作手记，每一次改版都公开更新日志，每一期榜单都写明计算方式。这些看似琐碎的细节，构成了品牌值得信赖的口碑基础。未来，七七动漫网会继续在原创动画、创作教育与城市影像三个方向深耕，把二次元内容做成有温度、有力量、能陪伴成长的文化产品。</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 图文索引 + 创作灵感 -->
+  <section class="sec" id="index" style="background:#faf7ff">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">图文索引</span>
+          <h2>七七动漫网内容索引：创作灵感与实用攻略</h2>
+          <p class="sub">为创作者准备的轻量内容索引，按用途分组，方便快速找到可用的方法与灵感。</p>
+        </div>
+      </div>
+      <div class="index-cards">
+        <article class="index-card">
+          <div class="cover"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 300'%3E%3Crect width='480' height='300' fill='%23fff3e6'/%3E%3Ccircle cx='120' cy='90' r='70' fill='%23ffb03a' opacity='.55'/%3E%3Cpath d='M0 220 Q120 150 240 210 T480 200 V300 H0Z' fill='%23ff8f4d' opacity='.7'/%3E%3Crect x='300' y='70' width='120' height='90' rx='10' fill='%23ffffff' opacity='.85'/%3E%3Crect x='318' y='92' width='80' height='8' rx='4' fill='%23ffb03a'/%3E%3Crect x='318' y='112' width='56' height='8' rx='4' fill='%23ffd7a1'/%3E%3Ctext x='30' y='50' font-size='18' font-weight='700' fill='%23b25c00'%3E冬季配色灵感%3C/text%3E%3C/svg%3E" alt="冬季动画配色灵感索引卡：暖橙色调与画布构图" width="480" height="300"></div>
+          <div class="body"><h3>冬季短片的 5 组配色方案</h3><p>从暖橙到冷蓝，附色值与使用场景说明，适合 3 分钟以内的短片。</p></div>
+        </article>
+        <article class="index-card">
+          <div class="cover"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 300'%3E%3Crect width='480' height='300' fill='%23eef4ff'/%3E%3Cg stroke='%2338a8ff' stroke-width='3' fill='none' opacity='.8'%3E%3Cpath d='M60 250 L140 150 L220 200 L300 90 L380 160 L440 110'/%3E%3C/g%3E%3Ccircle cx='300' cy='90' r='10' fill='%2338a8ff'/%3E%3Ccircle cx='140' cy='150' r='8' fill='%237b5cff'/%3E%3Ctext x='30' y='50' font-size='18' font-weight='700' fill='%232a5f9e'%3E分镜节奏曲线%3C/text%3E%3C/svg%3E" alt="分镜节奏曲线索引卡：折线图展示情节起伏" width="480" height="300"></div>
+          <div class="body"><h3>3 分钟叙事结构拆解图</h3><p>开头 20 秒如何留住观众？中段转折点放在哪里更有效？</p></div>
+        </article>
+        <article class="index-card">
+          <div class="cover"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 300'%3E%3Crect width='480' height='300' fill='%23f3eeff'/%3E%3Cg fill='%237b5cff' opacity='.7'%3E%3Crect x='50' y='180' width='40' height='80' rx='8'/%3E%3Crect x='110' y='140' width='40' height='120' rx='8'/%3E%3Crect x='170' y='100' width='40' height='160' rx='8'/%3E%3Crect x='230' y='160' width='40' height='100' rx='8'/%3E%3Crect x='290' y='120' width='40' height='140' rx='8'/%3E%3C/g%3E%3Ccircle cx='390' cy='100' r='34' fill='%23ff5d8f' opacity='.8'/%3E%3Ctext x='30' y='50' font-size='18' font-weight='700' fill='%23604aa8'%3E创作数据复盘%3C/text%3E%3C/svg%3E" alt="创作数据复盘索引卡：柱状图与圆形数据点" width="480" height="300"></div>
+          <div class="body"><h3>发布后 72 小时数据复盘清单</h3><p>完播率、收藏比、评论关键词，三个指标看懂作品表现。</p></div>
+        </article>
+      </div>
+      <div class="ideas">
+        <div class="idea"><h4>脚本灵感</h4><p>从「一封没有寄出的信」开始，让主角在雾里寻找地址，适合 3 分钟短片。</p></div>
+        <div class="idea"><h4>标题建议</h4><p>避免空泛口号，用具体场景+情绪落点，例如「雾散之前，她把信折成了船」。</p></div>
+        <div class="idea"><h4>剪辑思路</h4><p>转场前留 0.5 秒静默，让观众的情绪有落点，再进入下一段音乐。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 企业动态 -->
+  <section class="sec" id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">企业动态</span>
+          <h2>七七动漫网官方发布：内容更新与企业资讯</h2>
+          <p class="sub">平台重要节点、版本更新与合作信息均在此公示，欢迎持续关注。</p>
+        </div>
+      </div>
+      <div class="news">
+        <article class="news-item"><time>2026-11-28</time><h3>冬番共创计划开启报名</h3><p>面向全站创作者征集原创短片，入选作品将获得首页推荐与专项创作支持。</p></article>
+        <article class="news-item"><time>2026-11-20</time><h3>播放器体验优化上线</h3><p>新增倍速记忆与弹幕透明度调节，移动端加载速度平均提升 23%。</p></article>
+        <article class="news-item"><time>2026-11-12</time><h3>与三家动画团队达成合作</h3><p>平台正版片库将继续扩充，重点补充国风与治愈题材作品。</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 合作 + FAQ -->
+  <section class="sec" id="faq" style="background:#faf7ff">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">帮助中心</span>
+          <h2>七七动漫网常见问题与合作伙伴</h2>
+          <p class="sub">关于观看、投稿、版权与合作的高频问题，这里一次说清楚。</p>
+        </div>
+      </div>
+      <div class="partners" style="margin-bottom:28px">
+        <div class="partner">星海动画</div>
+        <div class="partner">青禾文创</div>
+        <div class="partner">南风音乐</div>
+        <div class="partner">纸飞机工作室</div>
+        <div class="partner">灯塔影像</div>
+      </div>
+      <div class="faq">
+        <details><summary>七七动漫网是官方网站吗？</summary><p>是的，七七动漫网为品牌官方网站，所有正版内容、官方公告与投稿入口均以本页面公布的通道为准。</p></details>
+        <details><summary>观看动画需要付费吗？</summary><p>平台大部分原创内容可免费观看，部分合作版权作品采用会员制，具体以作品详情页标注为准。</p></details>
+        <details><summary>如何成为签约创作者？</summary><p>通过页面底部的投稿入口提交作品与创作计划，编辑部会在 7 个工作日内反馈，通过后进入签约流程。</p></details>
+        <details><summary>投稿作品的版权归谁？</summary><p>作品版权归创作者所有，平台仅在授权范围内进行展示与推广，合作条款会在签约时明确说明。</p></details>
+        <details><summary>发现的画质或字幕问题如何反馈？</summary><p>可在作品页面使用举报与反馈入口提交，技术团队会按优先级排查处理。</p></details>
+        <details><summary>榜单数据如何计算？</summary><p>综合最近 7 天播放量、互动率与收藏数加权计算，榜单页面会标注更新时间。</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 投稿 -->
+  <section class="sec" id="publish">
+    <div class="wrap">
+      <div class="analysis" style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px;align-items:center">
+        <div>
+          <span class="eyebrow">联系与投稿</span>
+          <h2 style="margin:10px 0 10px">把你的作品，放上七七动漫网的首页</h2>
+          <p class="intro" style="max-width:640px">我们欢迎原创动画、创作教程、人物访谈与城市影像，也欢迎分享你的创作幕后。所有投稿都会收到具体反馈，无论是否入选。合作与商务请联系官方邮箱，工作日 24 小时内回复。</p>
+        </div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <button class="btn btn-primary" type="button" data-modal="submit">我要投稿</button>
+          <button class="btn btn-ghost" type="button" data-modal="comment">反馈建议</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="#top"><span class="logo-mark" aria-hidden="true">七</span><span>七七动漫网<small>QIQI ANIME</small></span></a>
+        <p>七七动漫网官方网站 | 原创动画与二次元内容平台，持续运营、正版高清、值得信赖。以匠心连接创作者与观众，构建温暖的内容生态。</p>
+        <div class="badges" style="margin-top:14px">
+          <span>正版授权</span><span>高清画质</span><span>社区共建</span>
+        </div>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#focus">焦点推荐</a></li>
+          <li><a href="#videos">动画片库</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#authors">创作者</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于平台</h4>
+        <ul>
+          <li><a href="#about">品牌解析</a></li>
+          <li><a href="#news">企业动态</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+          <li><a href="#publish">联系投稿</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <ul>
+          <li>邮箱：hello@qiqi-anime.example</li>
+          <li>合作：partner@qiqi-anime.example</li>
+          <li>工作时间：周一至周五 10:00–19:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© 2026 七七动漫网 版权所有 · 持续运营中</span>
+      <span>备案号：示例备案 2026000000 号 · 本页为品牌展示页面</span>
+    </div>
+  </div>
+</footer>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">参与讨论</h3>
+    <p id="modalDesc">留下你对这部作品的想法，优秀评论有机会出现在社区精选。</p>
+    <textarea id="modalText" rows="4" placeholder="写下你的看法…"></textarea>
+    <div class="modal-acts">
+      <button class="btn btn-ghost btn-sm" type="button" id="modalClose">取消</button>
+      <button class="btn btn-primary btn-sm" type="button" id="modalSend">提交</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('nav');
+  if(burger&&nav){
+    burger.addEventListener('click',function(){
+      var open=nav.classList.toggle('open');
+      burger.setAttribute('aria-expanded',open?'true':'false');
+    });
+    nav.addEventListener('click',function(e){
+      if(e.target.tagName==='A'){nav.classList.remove('open');burger.setAttribute('aria-expanded','false');}
+    });
+  }
+
+  var toastEl=document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2000);
+  }
+
+  var searchInput=document.getElementById('searchInput');
+  var searchResult=document.getElementById('searchResult');
+  var pool=['雾港旅人 第二季','星轨下的约定','纸上江湖 第6集','分镜脚本全流程','声优访谈 林澈','冬番共创计划','城市取景地巡礼','幕后拆解 8 堂课'];
+  searchInput.addEventListener('input',function(){
+    var kw=searchInput.value.trim();
+    if(!kw){searchResult.classList.remove('show');searchResult.innerHTML='';return;}
+    var hits=pool.filter(function(x){return x.indexOf(kw)>-1;});
+    if(!hits.length)hits=pool.filter(function(x){return kw.split('').some(function(c){return x.indexOf(c)>-1;});}).slice(0,4);
+    if(!hits.length){searchResult.innerHTML='<li>暂无匹配，试试「雾港」或「分镜」</li>';}
+    else{searchResult.innerHTML=hits.map(function(x){return '<li>'+x+'</li>';}).join('');}
+    searchResult.classList.add('show');
+  });
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){
+      toast('已在七七动漫网内为你检索：'+(searchInput.value.trim()||'全部内容'));
+      searchResult.classList.remove('show');
+    }
+  });
+  document.addEventListener('click',function(e){
+    if(!e.target.closest('.search'))searchResult.classList.remove('show');
+  });
+
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var b=btn.querySelector('b');
+      var on=btn.classList.toggle('on');
+      if(b){var n=parseInt(b.textContent,10)||0;b.textContent=on?n+1:n;}
+      btn.firstChild.textContent=on?'♥ 点赞 ':'♡ 点赞 ';
+      toast(on?'已点赞，感谢支持原创':'已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.textContent=on?'♥ 已收藏':'♡ 收藏';
+      toast(on?'已加入收藏夹':'已取消收藏');
+    });
+  });
+
+  function copyLink(){
+    var link='七七动漫网 · 原创动画高清平台';
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(function(){toast('官网信息已复制');},function(){toast('复制失败，请手动复制');});
+    }else{
+      toast('官网信息已复制');
+    }
+  }
+  document.querySelectorAll('[data-copy]').forEach(function(b){b.addEventListener('click',copyLink);});
+  var heroCopy=document.getElementById('heroCopy');
+  if(heroCopy)heroCopy.addEventListener('click',copyLink);
+
+  var modalMask=document.getElementById('modalMask');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalDesc=document.getElementById('modalDesc');
+  var modalText=document.getElementById('modalText');
+  var modalSend=document.getElementById('modalSend');
+  var currentMode='comment';
+  function openModal(mode,extra){
+    currentMode=mode;
+    if(mode==='submit'){
+      modalTitle.textContent='我要投稿';
+      modalDesc.textContent='填写作品名称或链接，编辑部会在 7 个工作日内反馈。';
+      modalText.placeholder='例如：3 分钟原创短片《雾散之前》';
+      modalSend.textContent='提交投稿';
+    }else if(mode==='author'){
+      modalTitle.textContent=extra+' · 作者主页';
+      modalDesc.textContent='该创作者已在七七动漫网发布原创内容，擅长领域与作品数据可在作者主页查看。';
+      modalText.placeholder='想对作者说的话…';
+      modalSend.textContent='发送支持';
+    }else{
+      modalTitle.textContent='参与讨论';
+      modalDesc.textContent='留下你对这部作品的想法，优秀评论有机会出现在社区精选。';
+      modalText.placeholder='写下你的看法…';
+      modalSend.textContent='提交';
+    }
+    modalText.value='';
+    modalMask.classList.add('show');
+    setTimeout(function(){modalText.focus();},50);
+  }
+  document.querySelectorAll('[data-modal]').forEach(function(b){
+    b.addEventListener('click',function(){openModal(b.getAttribute('data-modal'));});
+  });
+  document.querySelectorAll('[data-author]').forEach(function(b){
+    b.addEventListener('click',function(){openModal('author',b.getAttribute('data-author'));});
+  });
+  document.getElementById('modalClose').addEventListener('click',function(){modalMask.classList.remove('show');});
+  modalMask.addEventListener('click',function(e){if(e.target===modalMask)modalMask.classList.remove('show');});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')modalMask.classList.remove('show');});
+  modalSend.addEventListener('click',function(){
+    if(currentMode==='submit'){
+      if(modalText.value.trim().length<4){toast('请填写作品名称或链接');return;}
+      toast('投稿已提交，编辑部将尽快反馈');
+    }else if(currentMode==='author'){
+      toast('支持已送达创作者');
+    }else{
+      toast('评论已提交，感谢你的分享');
+    }
+    modalMask.classList.remove('show');
+  });
+
+  document.querySelectorAll('[data-filter]').forEach(function(tag){
+    tag.addEventListener('click',function(){
+      var f=tag.getAttribute('data-filter');
+      document.querySelectorAll('#videos .vrow').forEach(function(row){
+        var cat=row.getAttribute('data-cat')||'';
+        row.style.display=(f==='全部'||cat===f)?'':'none';
+      });
+      toast('已筛选：'+f);
+    });
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>500)toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+                                                                                                      </html>
